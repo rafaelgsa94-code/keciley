@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keciley Cibelly · Personal trainer em Goiânia · Planos presencial e on-line</title>
+<meta name="description" content="Treino personalizado com a personal trainer Keciley Cibelly (CREF 020813): consultoria on-line pelo app MFIT ou treino presencial em Goiânia, 2 ou 3 vezes por semana.">
+<meta name="theme-color" content="#240311">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keciley Cibelly · Personal trainer">
+<meta property="og:description" content="Consultoria on-line ou treino presencial em Goiânia. Escolha o seu plano.">
+<meta property="og:url" content="https://rafaelgsa94-code.github.io/keciley/">
+<meta property="og:image" content="https://rafaelgsa94-code.github.io/keciley/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rafaelgsa94-code.github.io/keciley/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Links de compra (MFIT) ===== */
+:root{
+  --v0:#16010A;--v1:#240311;--v2:#360518;--v3:#4C0826;--v4:#6E1238;
+  --o1:#FFF0C2;--o2:#F0D79B;--o3:#D2A85C;--o4:#B98634;
+  --creme:#FBF4E6;--apoio:#E6DCCB;--apoio2:#CDBBB0;
+  --ouro:linear-gradient(180deg,#FFF0C2 0%,#EBC570 45%,#C4923F 100%);
+  --ouro-h:linear-gradient(100deg,#B98634 0%,#F1D08A 30%,#FFF3D0 50%,#E2BA6A 70%,#B98634 100%);
+  --linha:rgba(240,215,155,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font-family:'Atkinson Hyperlegible',system-ui,sans-serif;background:var(--v1);color:var(--creme);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,100% - 40px);margin:0 auto}
+.ouro{background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ouro-h{background:var(--ouro-h);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;letter-spacing:-.01em;line-height:1.08;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:600}
+h2{font-size:clamp(34px,4.6vw,54px)}
+.kicker{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:var(--o2)}
+.lead{font-size:clamp(18px,1.7vw,20px);line-height:1.65;color:var(--apoio);text-wrap:pretty}
+section{position:relative;padding:clamp(72px,9vw,120px) 0}
+.centro{text-align:center}
+.centro .lead{margin-left:auto;margin-right:auto}
+.vidro{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--linha);border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.07)}
+.grao::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.losango{display:flex;align-items:center;gap:12px;justify-content:center}
+.losango i{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--o3))}
+.losango i:last-child{background:linear-gradient(90deg,var(--o3),transparent)}
+.losango b{width:8px;height:8px;transform:rotate(45deg);background:var(--o2)}
+
+/* botões */
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:19px 34px;border-radius:99px;background:var(--ouro-h);background-size:200% 100%;color:#2A1408;font-weight:700;font-size:19px;letter-spacing:.1px;box-shadow:0 16px 40px rgba(210,168,92,.26),inset 0 1px 0 rgba(255,255,255,.7);transition:transform .2s,box-shadow .2s,background-position .6s;text-align:center;line-height:1.25}
+.cta:hover{transform:translateY(-2px);box-shadow:0 22px 50px rgba(210,168,92,.36),inset 0 1px 0 rgba(255,255,255,.7);background-position:100% 0}
+.cta svg{width:20px;height:20px;flex:none}
+.cta.contorno{background:transparent;color:var(--o1);border:1.5px solid rgba(240,215,155,.55);box-shadow:none}
+.cta.contorno:hover{background:rgba(240,215,155,.08);border-color:var(--o2)}
+
+/* topo */
+.barra{position:absolute;top:0;left:0;right:0;z-index:10;padding:20px 0}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:12px}
+.marca img{height:38px;width:auto}
+.marca b{font-family:'Montserrat',sans-serif;font-size:14px;letter-spacing:2.6px;color:var(--o1);font-weight:700;display:block}
+.marca small{display:block;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:3.4px;color:var(--o3);font-weight:700;margin-top:2px}
+.barra a.mini{font-size:16px;font-weight:700;color:var(--o2);border:1px solid rgba(240,215,155,.4);padding:10px 20px;border-radius:99px;transition:background .2s}
+.barra a.mini:hover{background:rgba(240,215,155,.08)}
+
+/* hero */
+.hero{padding:120px 0 0;background:
+  radial-gradient(60% 60% at 78% 45%,rgba(150,34,84,.55),transparent 70%),
+  radial-gradient(70% 50% at 0% 0%,rgba(120,24,66,.45),transparent 70%),
+  linear-gradient(180deg,#3A0820 0%,#2A0516 55%,#1F030F 100%);overflow:hidden}
+.hero>.wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:28px;align-items:end;min-height:680px}
+.hero .texto{padding-bottom:96px;align-self:center}
+.selo{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:99px;border:1px solid rgba(240,215,155,.45);font-size:15px;font-weight:700;color:var(--o1);background:rgba(36,3,17,.45);margin-bottom:24px}
+.selo i{width:8px;height:8px;border-radius:50%;background:var(--o2);box-shadow:0 0 0 4px rgba(240,215,155,.18);flex:none}
+.hero h1{font-size:clamp(42px,5.6vw,70px)}
+.hero .lead{margin-top:22px;max-width:560px}
+.hero .acoes{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.confia{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:16px;color:var(--apoio);font-weight:700}
+.confia span{display:flex;align-items:center;gap:8px}
+.confia svg{width:20px;height:20px;flex:none}
+.palco{position:relative;height:640px;align-self:end}
+.palco .brilho{position:absolute;left:50%;top:44%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(210,168,92,.30),rgba(150,34,84,.25) 45%,transparent 70%);filter:blur(6px)}
+.palco .mono{position:absolute;width:600px;max-width:none;left:50%;top:40%;transform:translate(-50%,-50%);opacity:.09}
+.palco .pessoa{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:630px;width:auto;max-width:none;filter:drop-shadow(0 0 1px rgba(0,0,0,.8)) drop-shadow(0 30px 40px rgba(0,0,0,.45));-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.etiqueta{position:absolute;right:0;bottom:64px;z-index:3;padding:14px 20px;border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);background:rgba(36,3,17,.55)}
+.etiqueta span{display:block;font-size:15px;color:var(--apoio)}
+.etiqueta b{display:block;font-size:18px;color:var(--o1);margin-top:2px}
+.num{font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:.4px}
+
+/* faixa */
+.faixa{padding:20px 0;background:var(--ouro-h);color:#2A1408;overflow:hidden}
+.faixa .trilho{display:flex;gap:44px;white-space:nowrap;animation:corre 36s linear infinite;width:max-content}
+.faixa span{font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;letter-spacing:1.6px;text-transform:uppercase;display:flex;align-items:center;gap:44px}
+.faixa span::after{content:"";width:8px;height:8px;transform:rotate(45deg);background:#2A1408}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* objetivos */
+.objetivos{background:var(--v1)}
+.cards{margin-top:52px;display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.cards .vidro{flex:0 1 344px;padding:30px 28px;text-align:left}
+.cards .n{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:40px;line-height:1}
+.cards h3{font-size:25px;margin:14px 0 8px}
+.cards p{font-size:18px;line-height:1.55;color:var(--apoio)}
+
+/* como funciona */
+.como{background:radial-gradient(ellipse 70% 60% at 50% 0%,var(--v3),var(--v1) 70%)}
+.passos{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:p;text-align:left}
+.passo{padding:34px 30px;position:relative}
+.passo .num{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--ouro-h);color:#2A1408;font-family:'Playfair Display',serif;font-weight:700;font-size:24px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.passo h3{font-size:26px;margin:22px 0 10px}
+.passo p{font-size:18px;color:var(--apoio);line-height:1.6}
+.passos .seta{display:none}
+
+/* resultados */
+.resultados{background:var(--v1)}
+.ads{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ad{padding:12px;border-radius:22px}
+.ad .par{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ad figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/17;background:#12010a}
+.ad figure img{width:100%;height:100%;object-fit:cover}
+.ad figcaption{position:absolute;left:8px;bottom:8px;padding:4px 11px;border-radius:99px;font-size:15px;font-weight:700;background:rgba(22,1,10,.78);color:var(--apoio);border:1px solid rgba(240,215,155,.25)}
+.ad figure.depois figcaption{background:var(--ouro-h);color:#2A1408;border:0}
+.nota{margin-top:26px;font-size:16px;color:var(--apoio2)}
+
+/* planos */
+.planos{background:
+  radial-gradient(60% 55% at 50% 30%,rgba(150,34,84,.45),transparent 70%),
+  linear-gradient(180deg,var(--v1),var(--v2) 50%,var(--v1))}
+.grade-planos{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;text-align:left}
+.plano{position:relative;display:flex;flex-direction:column;padding:38px 30px 30px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--linha)}
+.plano.destaque{background:linear-gradient(160deg,rgba(76,8,38,.95),rgba(30,2,14,.96));border:1.5px solid rgba(240,215,155,.6);box-shadow:0 34px 80px rgba(0,0,0,.45),0 0 0 8px rgba(240,215,155,.05)}
+.plano .tag{position:absolute;top:-16px;left:30px;padding:7px 16px;border-radius:99px;background:var(--ouro-h);color:#2A1408;font-weight:700;font-size:15px;white-space:nowrap}
+.plano .tipo{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--o2)}
+.plano h3{font-size:30px;margin-top:10px}
+.plano .valor{display:flex;align-items:flex-start;gap:6px;margin-top:22px}
+.plano .valor small{font-size:22px;font-weight:700;margin-top:10px;color:var(--o1)}
+.plano .valor b{font-family:'Playfair Display',serif;font-size:66px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.plano .periodo{font-size:18px;color:var(--creme);font-weight:700;margin-top:6px}
+.plano .equiv{font-size:15px;font-weight:600;color:var(--apoio2);margin-top:4px;letter-spacing:.2px}
+.plano ul{list-style:none;margin:24px 0 30px;display:flex;flex-direction:column;gap:13px;padding-top:22px;border-top:1px solid var(--linha);flex:1}
+.plano li{display:flex;gap:12px;font-size:18px;line-height:1.45;color:var(--apoio)}
+.plano li svg{width:22px;height:22px;flex:none;margin-top:1px}
+.plano .cta{width:100%;padding:18px 20px;font-size:18px}
+.pagto{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:34px;font-size:16px;color:var(--apoio2);flex-wrap:wrap;text-align:center}
+.pagto svg{width:20px;height:20px;flex:none}
+
+/* sobre */
+.sobre{background:var(--v2);overflow:hidden}
+.sobre .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.sobre .logo{position:relative;display:grid;place-items:center;min-height:420px}
+.sobre .logo::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(210,168,92,.22),rgba(150,34,84,.2) 50%,transparent 72%)}
+.sobre .logo img{position:relative;width:min(360px,100%)}
+.sobre .lead+.lead{margin-top:14px}
+.credenciais{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.credenciais span,.credenciais a{padding:10px 18px;border-radius:99px;border:1px solid rgba(240,215,155,.32);font-size:16px;font-weight:700;color:var(--o1);background:rgba(36,3,17,.35)}
+
+/* faq */
+.faq{background:var(--v1)}
+.perguntas{max-width:840px;margin:48px auto 0;display:flex;flex-direction:column;gap:12px;text-align:left}
+details{border-radius:18px;border:1px solid rgba(240,215,155,.2);background:rgba(255,255,255,.03);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:22px 26px;font-weight:700;font-size:19px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:28px;font-weight:400;color:var(--o2);transition:transform .25s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 26px 24px;font-size:18px;line-height:1.65;color:var(--apoio)}
+
+/* final */
+.final{background:radial-gradient(ellipse 70% 80% at 50% 100%,var(--v3),var(--v1) 70%);text-align:center;overflow:hidden}
+.final .mono{position:absolute;width:720px;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.06}
+footer{padding:44px 0 120px;background:var(--v0);text-align:center;font-size:16px;color:var(--apoio2);line-height:1.7}
+footer .marca{justify-content:center;margin-bottom:14px}
+footer a{color:var(--o2);font-weight:700}
+footer .aviso{max-width:720px;margin:12px auto 0;font-size:15px;opacity:.85}
+
+/* barra fixa no celular */
+.fixa{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 20px;border-radius:99px;background:rgba(26,2,12,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(240,215,155,.35);box-shadow:0 20px 40px rgba(0,0,0,.5);transform:translateY(140%);opacity:0;visibility:hidden;transition:transform .4s,opacity .4s,visibility .4s}
+.fixa.on{transform:none;opacity:1;visibility:visible}
+.fixa small{display:block;font-size:15px;color:var(--apoio);white-space:nowrap}
+.fixa b{font-size:17px;color:var(--o1);white-space:nowrap}
+.fixa .cta{padding:13px 20px;font-size:17px;white-space:nowrap}
+
+/* entrada ao rolar */
+.js .sobe{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .sobe.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .sobe{opacity:1;transform:none;transition:none}.faixa .trilho{animation:none}}
+
+@media (max-width:1000px){
+  .ads{grid-template-columns:repeat(2,1fr)}
+  .grade-planos{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+  .plano.destaque{transform:none;margin-top:8px}
+}
+@media (max-width:900px){
+  .hero{padding-top:96px}
+  .hero>.wrap{grid-template-columns:1fr;min-height:0;gap:0}
+  .hero .texto{order:2;text-align:center;padding:8px 0 64px}
+  .hero .lead{margin-left:auto;margin-right:auto}
+  .hero .acoes,.confia{justify-content:center}
+  .palco{order:1;height:430px}
+  .palco .pessoa{height:430px}
+  .palco .mono{width:420px}
+  .palco .brilho{width:400px;height:400px}
+  .etiqueta{right:50%;transform:translateX(50%);bottom:10px;text-align:center;white-space:nowrap}
+  .passos{grid-template-columns:1fr}
+  .sobre .grade{grid-template-columns:1fr;gap:20px}
+  .sobre .logo{min-height:280px}
+  .sobre .logo::before{width:320px;height:320px}
+  .sobre .logo img{width:300px}
+  .fixa{display:flex}
+  .barra a.mini{display:none}
+}
+@media (max-width:560px){
+  body{font-size:18px}
+  .wrap{width:calc(100% - 32px)}
+  .hero .cta{width:100%}
+  .cards .vidro{flex-basis:100%}
+  .ads{grid-template-columns:1fr;max-width:400px;margin-left:auto;margin-right:auto}
+  .plano{padding:34px 22px 24px}
+  .plano .tag{left:22px}
+  .etiqueta{padding:10px 16px}
+  summary{padding:20px 20px;font-size:18px}
+  details p{padding:0 20px 22px}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero grao">
+  <div class="barra"><div class="wrap">
+    <div class="marca"><img src="assets/monograma.webp" alt="" width="57" height="38"><div><b>KECILEY CIBELLY</b><small>PERSONAL TRAINER</small></div></div>
+    <a class="mini" href="#planos">Ver os planos</a>
+  </div></div>
+  <div class="wrap">
+    <div class="texto sobe">
+      <div class="selo"><i></i>Personal trainer em Goiânia</div>
+      <h1>Treino com método, <em class="ouro-h">feito para o seu objetivo.</em></h1>
+      <p class="lead">Antes de começar, você faz uma avaliação. A partir dela, eu monto o seu treino, acompanho a sua evolução e adapto o plano de acordo com o seu progresso.</p>
+      <div class="acoes">
+        <a class="cta" href="#planos">Escolher meu plano <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="palco">
+      <div class="brilho"></div>
+      <img class="mono" src="assets/monograma.webp" alt="">
+      <img class="pessoa" src="assets/keciley.webp" alt="Keciley Cibelly, personal trainer" width="1060" height="1500">
+      <div class="etiqueta vidro"><span>Profissional de Educação Física</span><b class="num">CREF 020813</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="faixa" aria-hidden="true"><div class="trilho" id="faixa"></div></div>
+
+<!-- ===================== OBJETIVOS ===================== -->
+<section class="objetivos">
+  <div class="wrap centro">
+    <div class="kicker sobe">Para quem é</div>
+    <h2 class="sobe" style="margin-top:14px">Um treino para <em class="ouro">cada objetivo</em></h2>
+    <p class="lead sobe" style="margin-top:18px;max-width:640px">Cada plano é montado para o que você quer conquistar e para a sua realidade hoje.</p>
+    <div class="cards" id="objetivos"></div>
+  </div>
+</section>
+
+<!-- ===================== COMO FUNCIONA ===================== -->
+<section class="como grao">
+  <div class="wrap centro">
+    <div class="kicker sobe">Como funciona</div>
+    <h2 class="sobe" style="margin-top:14px">Do primeiro passo <em class="ouro">ao seu progresso</em></h2>
+    <div class="passos" id="passos"></div>
+  </div>
+</section>
+
+<!-- ===================== RESULTADOS ===================== -->
+<section class="resultados">
+  <div class="wrap centro">
+    <div class="kicker sobe">Resultados</div>
+    <h2 class="sobe" style="margin-top:14px">Resultados de quem <em class="ouro">treina comigo</em></h2>
+    <div class="ads" id="ads"></div>
+    <p class="nota sobe">Alunos reais. Os resultados variam de pessoa para pessoa e dependem da constância e da alimentação.</p>
+  </div>
+</section>
+
+<!-- ===================== PLANOS ===================== -->
+<section class="planos grao" id="planos">
+  <div class="wrap centro">
+    <div class="kicker sobe">Planos</div>
+    <h2 class="sobe" style="margin-top:14px">Escolha como <em class="ouro-h">você quer treinar</em></h2>
+    <div class="grade-planos" id="grade-planos"></div>
+    <p class="pagto sobe"><svg viewBox="0 0 24 24" fill="none" stroke="#F0D79B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Ao clicar, você vai para o pagamento no MFIT Personal, no cartão de crédito, com renovação automática.</p>
+  </div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section class="sobre grao">
+  <div class="wrap grade">
+    <div class="logo sobe"><img src="assets/logo.webp" alt="Logo Keciley Cibelly Personal Trainer" width="900" height="660"></div>
+    <div class="sobe">
+      <div class="kicker">Quem vai te acompanhar</div>
+      <h2 style="margin-top:14px">Prazer, eu sou a <em class="ouro-h">Keciley Cibelly</em></h2>
+      <p class="lead" style="margin-top:22px">Sou personal trainer em Goiânia. Trabalho com emagrecimento, hipertrofia, treino feminino com foco em glúteo, treino funcional e treinamento para idosos, no presencial e on-line.</p>
+      <div class="credenciais"><span class="num">CREF 020813</span><a href="https://www.instagram.com/keciley_personal/" target="_blank" rel="noopener">@keciley_personal</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq">
+  <div class="wrap centro">
+    <div class="kicker sobe">Dúvidas</div>
+    <h2 class="sobe" style="margin-top:14px">Perguntas <em class="ouro">frequentes</em></h2>
+    <div class="perguntas" id="faq"></div>
+  </div>
+</section>
+
+<!-- ===================== FINAL ===================== -->
+<section class="final grao">
+  <img class="mono" src="assets/monograma.webp" alt="">
+  <div class="wrap" style="position:relative">
+    <div class="losango sobe"><i></i><b></b><i></i></div>
+    <h2 class="sobe" style="margin-top:26px">O seu treino começa <em class="ouro-h">pela avaliação</em></h2>
+    <p class="lead sobe" style="margin:20px auto 0;max-width:600px">Escolha o plano, responda à avaliação pelo app e receba um treino montado para você.</p>
+    <div class="sobe" style="margin-top:34px"><a class="cta" href="#planos">Escolher meu plano <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="marca"><img src="assets/monograma.webp" alt="" width="57" height="38"><div style="text-align:left"><b>KECILEY CIBELLY</b><small>PERSONAL TRAINER</small></div></div>
+  <div><a href="https://www.instagram.com/keciley_personal/" target="_blank" rel="noopener">@keciley_personal</a> · Goiânia, GO · <span class="num">CREF 020813</span></div>
+  <div class="aviso">Pagamentos processados pelo MFIT Personal. Os resultados variam de pessoa para pessoa.</div>
+</footer>
+
+<div class="fixa" id="fixa"><div><small>Planos a partir de</small><b class="num">R$ 300 / 3 meses</b></div><a class="cta" href="#planos">Ver os planos</a></div>
+
+<script>
+/* Links de compra de cada plano no MFIT (página de vendas 130313) */
+const MFIT='https://pages.mfitpersonal.com.br/index?acao=page&tipo=2&page=130313&buyPage=';
+const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="#F0D79B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const SETA='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+document.getElementById('faixa').innerHTML=Array(2).fill(['Treino sob medida','Acompanhamento da evolução','Presencial e on-line','Treino no app MFIT'].map(t=>`<span>${t}</span>`).join('')).join('');
+
+document.getElementById('objetivos').innerHTML=[
+ ['01','Emagrecimento','Treino para perder gordura com constância, encaixado na sua rotina.'],
+ ['02','Hipertrofia','Ganho de massa muscular com progressão de carga planejada.'],
+ ['03','Glúteo e treino feminino','Treino com foco em glúteo e pernas, com técnica em cada exercício.'],
+ ['04','Treino funcional','Força, mobilidade e condicionamento para o dia a dia.'],
+ ['05','Treinamento para idosos','Força, equilíbrio e autonomia, no seu ritmo e com segurança.']]
+ .map(c=>`<div class="vidro sobe"><div class="n ouro">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('');
+
+document.getElementById('passos').innerHTML=[
+ ['Escolha o plano','On-line ou presencial, 2 ou 3 vezes por semana. A assinatura é feita pelo MFIT, no cartão.'],
+ ['Responda à avaliação','Depois da assinatura, você recebe a avaliação (anamnese) no app. É a partir dela que eu monto o seu treino.'],
+ ['Treine e evolua','Eu reviso o seu treino e adapto de acordo com a sua evolução.']]
+ .map((p,i)=>`<div class="passo vidro sobe"><div class="num">${i+1}</div><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join('');
+
+document.getElementById('ads').innerHTML=['a','b','c','d']
+ .map(k=>`<div class="ad vidro sobe"><div class="par"><figure><img src="assets/${k}-antes.jpg" alt="Aluno antes" loading="lazy"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/${k}-depois.jpg" alt="Aluno depois" loading="lazy"><figcaption>Depois</figcaption></figure></div></div>`).join('');
+
+document.getElementById('grade-planos').innerHTML=[
+ {id:130313,destaque:true,tag:'Treine de onde estiver',tipo:'On-line',nome:'Consultoria on-line',valor:'300',periodo:'pacote de 3 meses',equiv:'equivale a R$ 100 por mês',
+  itens:['Treino personalizado no app MFIT','Avaliação (anamnese) antes de começar','Treino revisado e adaptado de acordo com a sua evolução','Renovação automática a cada 3 meses'],cta:'Assinar a consultoria'},
+ {id:130314,tipo:'Presencial',nome:'2x na semana',valor:'600',periodo:'por mês',equiv:'em Goiânia',
+  itens:['Treino presencial comigo, 2 vezes por semana','Avaliação (anamnese) antes de começar','Treino adaptado de acordo com a sua evolução','Renovação automática todo mês'],cta:'Assinar o presencial 2x'},
+ {id:130315,tipo:'Presencial',nome:'3x na semana',valor:'800',periodo:'por mês',equiv:'em Goiânia',
+  itens:['Treino presencial comigo, 3 vezes por semana','Avaliação (anamnese) antes de começar','Treino adaptado de acordo com a sua evolução','Renovação automática todo mês'],cta:'Assinar o presencial 3x'}]
+ .map(p=>`<div class="plano sobe${p.destaque?' destaque':''}">${p.tag?`<div class="tag">${p.tag}</div>`:''}
+   <div class="tipo">${p.tipo}</div><h3>${p.nome}</h3>
+   <div class="valor"><small>R$</small><b class="ouro">${p.valor}</b></div>
+   <div class="periodo">${p.periodo}</div><div class="equiv num">${p.equiv}</div>
+   <ul>${p.itens.map(t=>`<li>${CHECK}<span>${t}</span></li>`).join('')}</ul>
+   <a class="cta${p.destaque?'':' contorno'}" href="${MFIT}${p.id}">${p.cta} ${SETA}</a></div>`).join('');
+
+document.getElementById('faq').innerHTML=[
+ ['Qual plano escolher?','Se você prefere treinar no seu horário, com o treino no app, a consultoria on-line atende. Se quer treinar comigo ao seu lado, escolha o presencial: 2 ou 3 vezes por semana, conforme a sua rotina.'],
+ ['Como funciona a cobrança?','A cobrança é automática no cartão de crédito, pelo MFIT Personal: a consultoria on-line a cada 3 meses e os planos presenciais todo mês.'],
+ ['Preciso fazer alguma avaliação antes de começar?','Sim. Depois da assinatura, você responde a uma avaliação (anamnese) pelo app, e o seu treino é montado a partir dela.'],
+ ['Como funciona a consultoria on-line?','Você recebe o seu treino no app MFIT, e eu reviso e adapto de acordo com a sua evolução.']]
+ .map((f,i)=>`<details class="sobe"${i==0?' open':''}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+/* entrada ao rolar */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.sobe').forEach(el=>io.observe(el));
+/* barra fixa: aparece depois do topo e some na seção de planos */
+const fixa=document.getElementById('fixa'),pl=document.getElementById('planos');
+addEventListener('scroll',()=>{const r=pl.getBoundingClientRect();fixa.classList.toggle('on',scrollY>innerHeight*.8&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
+</script>
+</body>
+</html>
